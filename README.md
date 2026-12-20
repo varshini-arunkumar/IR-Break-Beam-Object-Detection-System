@@ -104,11 +104,14 @@ The simulation enables testing of the counting algorithm, LED indicators, buzzer
 
 ### Simulation Link
 
-[Add Tinkercad project link here]
+https://www.tinkercad.com/things/fkkvYdEixUt-ir-break-beam-sensor/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=el9sQbUVr6cOqBOdFky-FnoMTsNx6TiSEiV43ETrHzg
 
 ### Simulation Screenshot
 
-[Insert simulation screenshot here]
+<img width="427" height="334" alt="image" src="https://github.com/user-attachments/assets/73269ec6-6841-4639-ad9c-9506ded46aac" />
+
+<img width="1280" height="454" alt="IR Break-Beam Sensor" src="https://github.com/user-attachments/assets/f477d25c-ad65-42a5-b080-e2d679a4a343" />
+
 
 ## Programming Logic
 
@@ -190,8 +193,7 @@ Through this project, I explored:
 - Hardware simulation and troubleshooting
 
 ## Demo Video
-
-[Add final demonstration video link here]
+https://github.com/varshini-arunkumar/IR-Break-Beam-Object-Detection-System/blob/main/WhatsApp%20Video%202026-12-16%20at%208.33.33%20PM%20(1).mp4
 
 ## Author
 
