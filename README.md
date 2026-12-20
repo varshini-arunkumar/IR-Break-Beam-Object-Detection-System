@@ -193,6 +193,8 @@ Through this project, I explored:
 - Hardware simulation and troubleshooting
 
 ## Demo Video
+<img width="1600" height="723" alt="WhatsApp Image 2026-12-16 at 8 26 09 PM" src="https://github.com/user-attachments/assets/5952bc23-ac47-449e-bd18-9399edb60f92" />
+
 https://github.com/varshini-arunkumar/IR-Break-Beam-Object-Detection-System/blob/main/WhatsApp%20Video%202026-12-16%20at%208.33.33%20PM%20(1).mp4
 
 ## Author
